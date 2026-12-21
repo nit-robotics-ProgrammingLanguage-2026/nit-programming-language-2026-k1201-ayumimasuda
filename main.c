@@ -2,14 +2,21 @@
 
 int gcd(int a, int b)
 {
-    /* TODO: 再帰呼び出しで最大公約数を返す */
-    return 0;
+    if (b == 0)
+    {
+        return a;
+    }
+
+    return gcd(b, a % b);
 }
 
 int main(void)
 {
     int a, b;
-    if (scanf("%d %d", &a, &b) != 2) return 0;
+
+    scanf("%d %d", &a, &b);
+
     printf("%d\n", gcd(a, b));
+
     return 0;
 }
